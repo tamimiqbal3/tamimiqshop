@@ -1,0 +1,6 @@
+{
+  "name": "Tamim's Shop",
+  "description": "Complete e-learning platform and personal portfolio by MD. Tamim Iqbal — AI Research, Web Engineering, Graphic Design, and STEM courses with bKash, Nagad, and Rocket checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
